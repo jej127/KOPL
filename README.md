@@ -1,4 +1,4 @@
-# KOPL
+# PAKDD2025- KOPL
 This is a Pytorch implementation of KOPL.
 
 ## Get Background Embeddings
